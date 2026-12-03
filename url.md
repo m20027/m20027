@@ -101,10 +101,11 @@ layout: page
 
 1. [SEGA TECH BLOG][SEGA]{:target=":_blank"}
 2. [arutema47's blog][arutema47's blog]{:target="_blank"}：LiDARやアナログ回路の研究者のブログ
+3. [壊れた27型液晶モニターを0円で処分、梱包は40Lゴミ袋2枚で済んだ][dispose_display]{:target="_blank"}
 
 [SEGA]: https://techblog.sega.jp/
 [arutema47's blog]: https://aru47.hatenablog.com/
-
+[dispose_display]: https://pc.watch.impress.co.jp/docs/topic/feature/2160474.html
 ---
 
 ## 研究
