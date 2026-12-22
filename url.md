@@ -40,6 +40,7 @@ layout: page
 5. [UNLOC][UNLOC]{:target="_blank"}: Ultrafast NonLinear Optical Characterization Group
 6. [Notes on Physics][NoteOnPhysics]{:target="_blank"}
 7. [The Net Advance of Physics: SPECIAL BIBLIOGRAPHIES, No.2][BIBLIOGRAPHIES]{:target="_blank"}
+8. [中嶋 慧(さとし)のホームページ][cf096240]{:target="_blank"}: 非平衡統計や共変解析力学の研究者
 
 [magnets_metals]: https://berman-shoenberg.blogspot.com/
 [KT]: https://note.com/ktaka324
@@ -48,6 +49,7 @@ layout: page
 [UNLOC]: https://sites.psu.edu/gopalan/
 [NoteOnPhysics]: https://phyx.readthedocs.io/en/latest/index.html
 [BIBLIOGRAPHIES]: https://web.mit.edu/redingtn/www/netadv/biblio2.html#strintsys
+[cf096240]: https://cf096240.cloudfree.jp/
 
 ### 相対論・電磁気学
 
