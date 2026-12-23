@@ -18,6 +18,7 @@ layout: page
 9. [ScienceHub][ScienceHub]{:target="_blank"}
 10. [xaktly][xaktly]{:target="_blank"}：高校・学部レベルの数学・科学
 11. [武内修先生のブログ][takeuchi]{:target="_blank"}
+12. [シャイな物理学][shai]{:target="_blank"}
 
 [Physics_andSon]: https://whyitsso.net/index.html
 [math]: https://haltasaki.github.io/books/math/
@@ -30,6 +31,7 @@ layout: page
 [ScienceHub]: https://sciencehub.tk-labo.com/
 [xaktly]: https://xaktly.com/index.html
 [takeuchi]: https://dora.bk.tsukuba.ac.jp/~takeuchi/
+[shai]: https://shyphys.org/index.html
 
 ### 統計力学・物性
 
